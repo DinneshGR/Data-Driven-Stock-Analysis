@@ -1,0 +1,86 @@
+{
+  "name": "NSE Dark",
+  "dataColors": [
+    "#00d4aa",
+    "#818cf8",
+    "#fbbf24",
+    "#f97316",
+    "#ec4899",
+    "#22d3ee",
+    "#a3e635"
+  ],
+  "background": "#0b0f1a",
+  "foreground": "#ffffff",
+  "tableAccent": "#00d4aa",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#111827"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#1f2d45"
+              }
+            }
+          }
+        ],
+
+        "title": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#ffffff"
+              }
+            },
+            "fontSize": 14,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#ffffff"
+              }
+            }
+          }
+        ],
+
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#ffffff"
+              }
+            }
+          }
+        ],
+
+        "values": [
+          {
+            "color": {
+              "solid": {
+                "color": "#ffffff"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
